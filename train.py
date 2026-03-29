@@ -519,7 +519,7 @@ WARMDOWN_RATIO = 0.5    # fraction of time budget for LR warmdown
 FINAL_LR_FRAC = 0.0     # final LR as fraction of initial
 
 # Model size (2080 Ti adjusted)
-DEPTH = 6               # number of transformer layers (reduced from 8)
+DEPTH = 8               # number of transformer layers
 DEVICE_BATCH_SIZE = 32  # increased from 16 to improve GPU utilization
 
 # ---------------------------------------------------------------------------
