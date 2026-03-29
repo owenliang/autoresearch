@@ -520,7 +520,7 @@ FINAL_LR_FRAC = 0.0     # final LR as fraction of initial
 
 # Model size (2080 Ti adjusted)
 DEPTH = 6               # number of transformer layers (reduced from 8)
-DEVICE_BATCH_SIZE = 16  # per-device batch size (reduced from 128)
+DEVICE_BATCH_SIZE = 32  # increased from 16 to improve GPU utilization
 
 # ---------------------------------------------------------------------------
 # Setup: tokenizer, model, optimizer, dataloader
